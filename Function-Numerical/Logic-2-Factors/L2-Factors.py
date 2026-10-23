@@ -6,7 +6,7 @@ def Factors(n):
             if i != (n // i):
                 print((n // i), end=" ")
         i += 1
-
+        
 def countFactors(n):
     count = 0
     i = 1
