@@ -6,6 +6,7 @@ def countDigits(n):
         n = n // 10
         count += 1
     return count  
+
 def isASN(n):
     temp = n  
     if n < 0 :
@@ -22,7 +23,7 @@ def isASN(n):
 n = int(input("Enter how many Arm Strong Numbers You want: "))
 print(f"The first {n} Arm Strong Numbers are: ")        
 count = 0 
-num = 0 
+num = 1
 while count < n:
     if isASN(num):
         print(num,end=" ")
