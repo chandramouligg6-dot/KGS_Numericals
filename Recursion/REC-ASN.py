@@ -12,8 +12,8 @@ def recursive_ASN(n, asn, pow, temp):
     asn = asn + (base**pow)
     n = n // 10
     return recursive_ASN(n, asn, pow, temp)
-num = int(input("Enter a value: "))
 
+num = int(input("Enter a value: "))
 pow = recursive_CountDigits(num,0)
 print("The count of numbers are: ",pow)
 
