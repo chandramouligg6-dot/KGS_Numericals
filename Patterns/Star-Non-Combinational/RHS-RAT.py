@@ -6,10 +6,10 @@ n = int(input("Enter a value: "))
 for i in range(1, (n + 1)):
     #INNER LOOP IS MAINLY FOR COLUMS 
     #Inner-1 loop is for SPACE
-    for k in range(n, i, -1):
-        print(" ",end= "")
+    for k in range(n, i , -1):
+        print(" ",end= " ")
 
     #Inner-2 loop is for STAR
     for j in range(1, (i + 1)):
-        print("*",end= "")
+        print("*",end= " ")
     print()
